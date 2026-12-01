@@ -32,8 +32,8 @@ Fluxo do n8n que posta no TikTok os vídeos do dia, pela API oficial de publica�
 ## Como executar
 
 ```
-git clone https://github.com/pedro-vignoli/projeto-n8n-tiktok.git
-cd projeto-n8n-tiktok
+git clone https://github.com/pedro-vignoli/n8n-tiktok.git
+cd n8n-tiktok
 cp .env.example .env        # defina VIDEOS_DIR com a pasta dos vídeos
 docker compose up -d
 node scripts/authorize.js   # uma vez, guarda o token no volume do n8n

@@ -32,8 +32,8 @@ n8n workflow that posts the day's videos to TikTok through the official Content 
 ## How to run
 
 ```
-git clone https://github.com/pedro-vignoli/projeto-n8n-tiktok.git
-cd projeto-n8n-tiktok
+git clone https://github.com/pedro-vignoli/n8n-tiktok.git
+cd n8n-tiktok
 cp .env.example .env        # set VIDEOS_DIR to your videos folder
 docker compose up -d
 node scripts/authorize.js   # one time, saves the token in the n8n volume
